@@ -4,7 +4,7 @@
 * napravljena su dva valjka, jedan predstavlja držač otvarača drugi početak metalnog dela
 * omogućeno rotiranje delova otvarača
 
-## Za sledeći report:## 
+## Za sledeći report: ##
 * parametrizacija spirale metalnog dela
 * postavljanje svetla
 
