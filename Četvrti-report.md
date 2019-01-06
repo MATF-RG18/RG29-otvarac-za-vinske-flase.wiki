@@ -1,4 +1,4 @@
-## Četvrti report: ## 
+## Rađeno u četvrtom report-u: ## 
 * napravljen još jedan otvarač
 * dodata opcija da korisnik bira otvarač
 * delimično urađena animacija otvaranja
