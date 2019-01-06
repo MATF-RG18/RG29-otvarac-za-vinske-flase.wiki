@@ -1,7 +1,8 @@
-## Treći report: ## 
+## Rađeno u trećem report: ## 
 * Napravljena je flaša sa dva sloja stakla
 * Napravljen je pampur
 * Napravljena je animacija vađenja pampura
+
 ## Za sledeći report: ## 
 * Napraviti drugačiji otvarač
 
