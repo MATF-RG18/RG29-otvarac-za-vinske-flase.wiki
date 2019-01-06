@@ -1,4 +1,4 @@
-## Rađeno u trećem report: ## 
+## Rađeno u trećem report-u: ## 
 * Napravljena je flaša sa dva sloja stakla
 * Napravljen je pampur
 * Napravljena je animacija vađenja pampura
